@@ -1,25 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About</title>
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About</title>
+    <script src="js/app.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-   <nav>
+<nav>
     <a href="index.html">Home</a>
     <a href="originals.html">Original/Adapted Recipes</a>
     <a href="bonus.html">Bonus Content</a>
-  </nav>
-  <main>
+</nav>
+<main>
     <h1>Here's some of our original or adapted recipes</h1>
-      <p> Hmm, none so far - too complicated to add. Check back another day!</p>
+    <p> Hmm, none so far - too complicated to add. Check back another day!</p>
 
-  <div id="chefs-list"></div>
+    <div class="dropdown">
+        <button id="dropdown-button">
+            Upcoming recipes!
+        </button>
+        <div id="dropdown-menu">
+            <p>Chicken & rice</p>
+            <p>Spaghetti & meatballs</p>
+            <p>Blueberry muffins</p>
+        </div>
+    </div>
 
 
-  </main>
+</main>
 </body>
 </html>
