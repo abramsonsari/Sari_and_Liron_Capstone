@@ -19,3 +19,13 @@ if (form){
 
     });
 }
+const button = document.getElementById("dropdown-button");
+
+const menu = document.getElementById("dropdown-menu");
+
+if (button && menu) {
+    button.addEventListener("click", function() {
+        menu.classList.toggle("show");
+    });
+}
+
