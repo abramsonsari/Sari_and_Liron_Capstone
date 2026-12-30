@@ -51,10 +51,10 @@ p {
 }
 
 #gif {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: block;
   width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
 }
 
 .bonus nav{
