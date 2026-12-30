@@ -186,6 +186,11 @@ button:disabled {
     font-size: x-small;
     align-content: center;
     justify-content: center;
+    valign-text: center;
+    margin: 10px;
+    padding: 5px;
+    width: 130px;
+    height: 35px;
 }
 
 #dropdown-menu {
