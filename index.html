@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baking Sites</title>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+
+
 </head>
 <body>
 
@@ -29,22 +32,25 @@ Love & Lemons is Liron’s go-to for fresh, flavorful recipes and creative every
     <p>And of course, we had to add Kosher.com. Kosher.com is a go-to source for kosher cooking inspiration, featuring a wide variety of recipes for every occasion. From creative fleishig dinners and delicious side dishes to baked goods, holiday menus, and everyday meals, it offers plenty of ideas, helpful videos, and recipes from popular chefs.</p>
 
   <h2 id="form-section">Join our recipe email list!</h2>
-  <form action="/submit" method="POST" id="form">
+  <form action="/submit" method="POST" novalidate>
       <fieldset>
           <legend>Recipe Request Form</legend>
           <div>
-              <label for="username">Name:</label>
-              <input type="text" id="username" name="username" required>
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name">
           </div>
           <div>
               <label for="email">Email:</label>
-              <input type="email" id="email" name="email" required>
+              <input type="email" id="email" name="email" aria-describedby="message">
           </div>
               <button type="submit">Submit</button>
-
+          <p id="form-message" role="alert" ></p>
       </fieldset>
   </form>
 
   </main>
+    <footer>
+        © Sari and Liron Inc. 2026
+    </footer>
 </body>
 </html>
