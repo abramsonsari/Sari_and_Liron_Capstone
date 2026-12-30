@@ -5,7 +5,7 @@
 }
 
 body {
-  font-family: 'trebuchet ms', sans-serif;
+  font-family: 'Trebuchet MS', sans-serif;
   margin: 0;
   color: #33202A;
   background-color: #FAF5F6;
@@ -32,7 +32,6 @@ nav a:hover {
 
 main {
   padding: 20px;
-  max-width: 640px;
   margin: 0 auto;
 }
 
@@ -74,7 +73,7 @@ p {
     color: deeppink;
     text-align: center;
     font-size: 5rem;
-    font-family: Forte;
+    font-family: Forte, sans-serif;
 
 }
 #home{
