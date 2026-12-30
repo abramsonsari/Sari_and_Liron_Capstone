@@ -181,3 +181,17 @@ button:disabled {
     box-shadow: none;
     background: #dcdcdc;
 }
+
+#dropdown-button{
+    font-size: x-small;
+    align-content: center;
+    justify-content: center;
+}
+
+#dropdown-menu {
+    display: none;
+}
+
+#dropdown-menu.show {
+    display: block;
+}
