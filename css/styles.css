@@ -5,7 +5,7 @@
 }
 
 body {
-  margin: 0px;
+  margin: 0;
   font-family: 'Trebuchet MS', sans-serif;
   color: #33202A;
   background-color: #FAF5F6;
@@ -98,7 +98,4 @@ border: 3px solid deepskyblue;
     color: #4A3A3C;
 
     font-weight: bold;
-
-
-
 }
