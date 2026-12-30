@@ -33,6 +33,7 @@ nav a:hover {
 main {
   padding: 20px;
   margin: 0 auto;
+  line-height: 300%;
 }
 
 h1 {
@@ -90,4 +91,13 @@ border: 3px solid deepskyblue;
     border: 3px solid yellow;
     padding: 6px 14px;
     border-radius: 6px;
+}
+
+.site-name{
+    color: #4A3A3C;
+    text-decoration: none;
+    font-weight: bold;
+
+
+
 }
